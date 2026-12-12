@@ -56,81 +56,9 @@
           </div>
         </div>
 
-        <!-- Clean Editor UI Mock Card -->
-        <div class="editor-mock" aria-label="Noir editor interface preview">
-          <div class="mock-titlebar">
-            <div class="mock-dots" aria-hidden="true">
-              <span></span><span></span><span></span>
-            </div>
-            <div class="mock-tabs">
-              <span class="mock-tab active">editor.rs</span>
-              <span class="mock-tab">lsp.rs</span>
-              <span class="mock-tab">terminal.rs</span>
-            </div>
-            <div class="mock-meta">
-              <span class="mock-branch">main</span>
-              <span>UTF-8</span>
-            </div>
-          </div>
-
-          <div class="mock-body">
-            <aside class="mock-sidebar" aria-hidden="true">
-              <div class="mock-sidebar-title">EXPLORER</div>
-              <ul class="mock-tree">
-                <li class="dir">src/</li>
-                <li class="file active">editor.rs</li>
-                <li class="file">lsp.rs</li>
-                <li class="file">runner.rs</li>
-                <li class="file">terminal.rs</li>
-                <li class="file">diff.rs</li>
-                <li class="file">Cargo.toml</li>
-              </ul>
-            </aside>
-
-            <div class="mock-code-wrap">
-              <div class="mock-code" aria-hidden="true">
-                <div class="code-line"><span class="ln">1</span><span class="kw">use</span> <span class="id">crate</span>::{<span class="ty">Buffer</span>, <span class="ty">LspClient</span>, <span class="ty">Viewport</span>};</div>
-                <div class="code-line"><span class="ln">2</span></div>
-                <div class="code-line"><span class="ln">3</span><span class="kw">pub struct</span> <span class="ty">NoirEditor</span> {</div>
-                <div class="code-line"><span class="ln">4</span>    <span class="id">buffer</span>: <span class="ty">Buffer</span>,</div>
-                <div class="code-line"><span class="ln">5</span>    <span class="id">lsp</span>: <span class="ty">Option</span>&lt;<span class="ty">LspClient</span>&gt;,</div>
-                <div class="code-line"><span class="ln">6</span>    <span class="id">viewport</span>: <span class="ty">Viewport</span>,</div>
-                <div class="code-line"><span class="ln">7</span>}</div>
-                <div class="code-line"><span class="ln">8</span></div>
-                <div class="code-line"><span class="ln">9</span><span class="kw">impl</span> <span class="ty">NoirEditor</span> {</div>
-                <div class="code-line active"><span class="ln">10</span>    <span class="kw">pub fn</span> <span class="fn">render</span>(&amp;<span class="kw">self</span>) -&gt; <span class="ty">Result</span>&lt;()&gt; {<span class="cursor"></span></div>
-                <div class="code-line"><span class="ln">11</span>        <span class="kw">let</span> <span class="id">frame</span> = <span class="kw">self</span>.<span class="id">viewport</span>.<span class="fn">sync</span>(&amp;<span class="kw">self</span>.<span class="id">buffer</span>);</div>
-                <div class="code-line"><span class="ln">12</span>        <span class="id">frame</span>.<span class="fn">commit</span>() <span class="cm">// 0ms overhead</span></div>
-                <div class="code-line"><span class="ln">13</span>    }</div>
-                <div class="code-line"><span class="ln">14</span>}</div>
-              </div>
-
-              <div class="mock-minimap" aria-hidden="true">
-                <span style="width: 60%"></span>
-                <span style="width: 25%"></span>
-                <span style="width: 75%"></span>
-                <span style="width: 50%"></span>
-                <span style="width: 65%"></span>
-                <span style="width: 45%"></span>
-                <span style="width: 20%"></span>
-                <span style="width: 55%"></span>
-                <span class="hl" style="width: 85%"></span>
-                <span style="width: 90%"></span>
-                <span style="width: 70%"></span>
-                <span style="width: 30%"></span>
-              </div>
-            </div>
-          </div>
-
-          <div class="mock-terminal" aria-hidden="true">
-            <div class="mock-term-header">
-              <span>TERMINAL</span>
-              <span>RUN MANAGER: cargo check</span>
-            </div>
-            <div class="mock-term-body">
-              <span class="term-prompt">$</span> cargo check --release &nbsp;<span class="term-ok">Finished in 0.14s · 0 warnings</span>
-            </div>
-          </div>
+        <!-- Editor Preview Image -->
+        <div class="hero-preview">
+          <img src="assets/noir-preview.jpeg" alt="Noir エディターの画面プレビュー" loading="eager" decoding="async">
         </div>
       </div>
     </section>
