@@ -170,7 +170,7 @@
 
           <article class="card download-card" data-asset-key="linux-deb">
             <div class="download-meta">
-              <span class="download-os">Ubuntu / Debian</span>
+              <span class="download-os" data-i18n="downloads.linuxDebTitle">Ubuntu / Debian（推奨）</span>
               <span class="download-arch">amd64</span>
             </div>
             <div class="download-file">
@@ -178,6 +178,18 @@
               <span class="download-size" id="size-linux-deb">—</span>
             </div>
             <a id="link-linux-deb" class="btn btn-secondary" href="https://github.com/caster0469/noir-editor/releases/latest" data-i18n="downloads.btn">ダウンロード</a>
+          </article>
+
+          <article class="card download-card" data-asset-key="linux-appimage">
+            <div class="download-meta">
+              <span class="download-os" data-i18n="downloads.linuxAppImageTitle">その他 Linux / 上級者向け（自動更新対応）</span>
+              <span class="download-arch">x86_64</span>
+            </div>
+            <div class="download-file">
+              <code>.AppImage</code>
+              <span class="download-size" id="size-linux-appimage">—</span>
+            </div>
+            <a id="link-linux-appimage" class="btn btn-secondary" href="https://github.com/caster0469/noir-editor/releases/latest" data-i18n="downloads.btn">ダウンロード</a>
           </article>
         </div>
 
@@ -187,7 +199,10 @@
             <div class="guide-item">
               <h4>macOS</h4>
               <p data-i18n="downloads.guideMac">「開発元を確認できないため開けません」と表示される場合は、アプリケーションを <code>/Applications</code> へ移動後、ターミナルで以下を実行するか「システム設定 &gt; プライバシーとセキュリティ」から「このまま開く」を選択してください。</p>
-              <pre><code>xattr -cr /Applications/Noir.app</code></pre>
+              <div class="cmd-block">
+                <pre><code>xattr -cr /Applications/Noir.app</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
             </div>
             <div class="guide-item">
               <h4>Windows</h4>
@@ -196,7 +211,34 @@
             <div class="guide-item">
               <h4>Ubuntu / Debian</h4>
               <p data-i18n="downloads.guideLinux">ダウンロードした <code>.deb</code> パッケージを以下のコマンドでインストールできます。</p>
-              <pre><code>sudo apt install ./noir_*_amd64.deb</code></pre>
+              <div class="cmd-block">
+                <pre><code>sudo apt install ./Noir_*.deb</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
+            </div>
+            <div class="guide-item">
+              <h4>Linux AppImage</h4>
+              <p data-i18n="downloads.guideAppImage">ダウンロードした AppImage に実行権限を付与して起動します。</p>
+              <div class="cmd-block">
+                <pre><code>chmod +x Noir_*.AppImage &amp;&amp; ./Noir_*.AppImage</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
+              <p class="cmd-note" data-i18n="downloads.guideAppImageFuse">FUSE が未導入の環境では、Ubuntu バージョンに応じて以下を実行してください。</p>
+              <span class="cmd-label">Ubuntu 22.04</span>
+              <div class="cmd-block">
+                <pre><code>sudo apt install libfuse2</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
+              <span class="cmd-label">Ubuntu 24.04</span>
+              <div class="cmd-block">
+                <pre><code>sudo apt install libfuse2t64</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
+              <p class="cmd-note" data-i18n="downloads.guideAppImageGpu">GPU 描画で不具合が出る場合（任意）：</p>
+              <div class="cmd-block">
+                <pre><code>WEBKIT_DISABLE_DMABUF_RENDERER=1 ./Noir_*.AppImage</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
             </div>
           </div>
         </details>
