@@ -36,7 +36,7 @@
       "downloads.linuxAppImageTitle": "その他 Linux / 上級者向け（自動更新対応）",
       "downloads.unsignedTitle": "未署名ビルドの初回起動手順（macOS / Windows / Linux）",
       "downloads.guideMac":
-        "「開発元を確認できないため開けません」と表示される場合は、アプリケーションを /Applications へ移動後、ターミナルで以下を実行するか「システム設定 > プライバシーとセキュリティ」から「このまま開く」を選択してください。",
+        "「“Noir”は壊れているため開けません」または「開発元を確認できないため開けません」と表示される場合は、Noir.app を「アプリケーション」フォルダーへ入れたあと、ターミナルで以下を実行するか「システム設定 > プライバシーとセキュリティ」から「このまま開く」を選択してください。",
       "downloads.guideWin":
         "SmartScreen の警告が表示された場合は、「詳細情報」をクリックしてから「実行」を選択してください。",
       "downloads.guideLinux":
@@ -95,7 +95,7 @@
       "downloads.linuxAppImageTitle": "Other Linux / Advanced (Auto-update)",
       "downloads.unsignedTitle": "First-launch guide for unsigned builds (macOS / Windows / Linux)",
       "downloads.guideMac":
-        'If macOS says the developer cannot be verified, move Noir.app to /Applications and run the command below in Terminal, or choose "Open Anyway" in System Settings > Privacy & Security.',
+        'If macOS says "Noir" is damaged and can\'t be opened or the developer cannot be verified, move Noir.app to the Applications folder and run the command below in Terminal, or choose "Open Anyway" in System Settings > Privacy & Security.',
       "downloads.guideWin":
         'If Windows SmartScreen appears, click "More info" and then select "Run anyway".',
       "downloads.guideLinux":
