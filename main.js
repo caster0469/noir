@@ -32,6 +32,8 @@
       "downloads.subheading": "お使いのプラットフォーム向けパッケージを選択してください。",
       "downloads.subheadingVersion": "最新リリース {version} — お使いのプラットフォーム向けパッケージを選択してください。",
       "downloads.btn": "ダウンロード",
+      "downloads.linuxDebTitle": "Ubuntu / Debian（推奨）",
+      "downloads.linuxAppImageTitle": "その他 Linux / 上級者向け（自動更新対応）",
       "downloads.unsignedTitle": "未署名ビルドの初回起動手順（macOS / Windows / Linux）",
       "downloads.guideMac":
         "「開発元を確認できないため開けません」と表示される場合は、アプリケーションを /Applications へ移動後、ターミナルで以下を実行するか「システム設定 > プライバシーとセキュリティ」から「このまま開く」を選択してください。",
@@ -39,6 +41,14 @@
         "SmartScreen の警告が表示された場合は、「詳細情報」をクリックしてから「実行」を選択してください。",
       "downloads.guideLinux":
         "ダウンロードした .deb パッケージを以下のコマンドでインストールできます。",
+      "downloads.guideAppImage":
+        "ダウンロードした AppImage に実行権限を付与して起動します。",
+      "downloads.guideAppImageFuse":
+        "FUSE が未導入の環境では、Ubuntu バージョンに応じて以下を実行してください。",
+      "downloads.guideAppImageGpu":
+        "GPU 描画で不具合が出る場合（任意）：",
+      "cmd.copy": "コピー",
+      "cmd.copied": "コピー済み ✓",
       "footer.copy": "余計なもののないネイティブコードエディター。",
       osCta: {
         mac: "{os}版をダウンロード{ver}",
@@ -81,6 +91,8 @@
       "downloads.subheading": "Select the package for your platform.",
       "downloads.subheadingVersion": "Latest release {version} — Select the package for your platform.",
       "downloads.btn": "Download",
+      "downloads.linuxDebTitle": "Ubuntu / Debian (Recommended)",
+      "downloads.linuxAppImageTitle": "Other Linux / Advanced (Auto-update)",
       "downloads.unsignedTitle": "First-launch guide for unsigned builds (macOS / Windows / Linux)",
       "downloads.guideMac":
         'If macOS says the developer cannot be verified, move Noir.app to /Applications and run the command below in Terminal, or choose "Open Anyway" in System Settings > Privacy & Security.',
@@ -88,6 +100,14 @@
         'If Windows SmartScreen appears, click "More info" and then select "Run anyway".',
       "downloads.guideLinux":
         "Install the downloaded .deb package using the following command:",
+      "downloads.guideAppImage":
+        "Grant execute permission to the downloaded AppImage and launch it:",
+      "downloads.guideAppImageFuse":
+        "If FUSE is not installed, run the command for your Ubuntu version:",
+      "downloads.guideAppImageGpu":
+        "If GPU rendering issues occur (optional):",
+      "cmd.copy": "Copy",
+      "cmd.copied": "Copied ✓",
       "footer.copy": "Minimalist native code editor.",
       osCta: {
         mac: "Download for {os}{ver}",
@@ -113,6 +133,7 @@
       "mac-x64": { suffix: "x64.dmg", url: FALLBACK_URL, size: "" },
       "win-x64": { suffix: "x64-setup.exe", url: FALLBACK_URL, size: "" },
       "linux-deb": { suffix: "amd64.deb", url: FALLBACK_URL, size: "" },
+      "linux-appimage": { suffix: ".AppImage", url: FALLBACK_URL, size: "" },
     },
   };
 
@@ -244,7 +265,36 @@
         currentLang = lang;
         localStorage.setItem("noir-lang", currentLang);
         renderUI();
+        document.querySelectorAll(".copy-btn.is-copied").forEach((copyBtn) => {
+          copyBtn.textContent = i18n[currentLang]["cmd.copied"];
+        });
       }
+    });
+  });
+
+  document.querySelectorAll(".copy-btn").forEach((btn) => {
+    let resetTimer = null;
+    btn.addEventListener("click", async () => {
+      const block = btn.closest(".cmd-block");
+      const codeEl = block && block.querySelector("code");
+      const text = codeEl ? codeEl.textContent.trim() : "";
+      if (!text) return;
+
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        return;
+      }
+
+      if (resetTimer) clearTimeout(resetTimer);
+      btn.classList.add("is-copied");
+      btn.textContent = i18n[currentLang]["cmd.copied"];
+
+      resetTimer = setTimeout(() => {
+        btn.classList.remove("is-copied");
+        btn.textContent = i18n[currentLang]["cmd.copy"];
+        resetTimer = null;
+      }, 1500);
     });
   });
 
