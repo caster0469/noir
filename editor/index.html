@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Noir Editor — AI なし。作業を妨げるものもなし。コードだけ。</title>
-  <meta name="description" content="Noir Editor は超軽量・ネイティブ動作のミニマルコードエディターです。">
+  <title>NoirCodeEditor — AI なし。作業を妨げるものもなし。コードだけ。</title>
+  <meta name="description" content="NoirCodeEditor は超軽量・ネイティブ動作のミニマルコードエディターです。">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0c' stroke='%2327272a' stroke-width='2'/%3E%3Cpath d='M12.5 8.5c-1.4 0-2 .8-2 2.2v3.1c0 1.1-.5 1.8-1.5 2.2 1 .4 1.5 1.1 1.5 2.2v3.1c0 1.4.6 2.2 2 2.2M19.5 8.5c1.4 0 2 .8 2 2.2v3.1c0 1.1.5 1.8 1.5 2.2-1 .4-1.5 1.1-1.5 2.2v3.1c0 1.4-.6 2.2-2 2.2' fill='none' stroke='%23f4f4f5' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <script>
     try {
@@ -43,7 +43,7 @@
 
         <!-- Editor Preview Image -->
         <div class="hero-preview">
-          <img src="../assets/noir-preview.jpeg" alt="Noir エディターの画面プレビュー" data-i18n-alt="editor.hero.previewAlt" loading="eager" decoding="async">
+          <img src="../assets/noir-preview.jpeg" alt="NoirCodeEditor の画面プレビュー" data-i18n-alt="editor.hero.previewAlt" loading="eager" decoding="async">
         </div>
       </div>
     </section>
@@ -183,9 +183,9 @@
           <div class="unsigned-content">
             <div class="guide-item">
               <h4>macOS</h4>
-              <p data-i18n="editor.downloads.guideMac">「“Noir”は壊れているため開けません」または「開発元を確認できないため開けません」と表示される場合は、<code>Noir.app</code> を「アプリケーション」フォルダーへ入れたあと、ターミナルで以下を実行するか「システム設定 &gt; プライバシーとセキュリティ」から「このまま開く」を選択してください。</p>
+              <p data-i18n="editor.downloads.guideMac">「“NoirCodeEditor”は壊れているため開けません」または「開発元を確認できないため開けません」と表示される場合は、<code>NoirCodeEditor.app</code> を「アプリケーション」フォルダーへ入れたあと、ターミナルで以下を実行するか「システム設定 &gt; プライバシーとセキュリティ」から「このまま開く」を選択してください。</p>
               <div class="cmd-block">
-                <pre><code>xattr -cr /Applications/Noir.app</code></pre>
+                <pre><code>xattr -cr /Applications/NoirCodeEditor.app</code></pre>
                 <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
               </div>
             </div>
@@ -197,7 +197,7 @@
               <h4>Ubuntu / Debian</h4>
               <p data-i18n="editor.downloads.guideLinux">ダウンロードした <code>.deb</code> パッケージを以下のコマンドでインストールできます。</p>
               <div class="cmd-block">
-                <pre><code>sudo apt install ./Noir_*.deb</code></pre>
+                <pre><code>sudo apt install ./NoirCodeEditor_*.deb</code></pre>
                 <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
               </div>
             </div>
@@ -205,7 +205,7 @@
               <h4>Linux AppImage</h4>
               <p data-i18n="editor.downloads.guideAppImage">ダウンロードした AppImage に実行権限を付与して起動します。</p>
               <div class="cmd-block">
-                <pre><code>chmod +x Noir_*.AppImage &amp;&amp; ./Noir_*.AppImage</code></pre>
+                <pre><code>chmod +x NoirCodeEditor_*.AppImage &amp;&amp; ./NoirCodeEditor_*.AppImage</code></pre>
                 <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
               </div>
               <p class="cmd-note" data-i18n="editor.downloads.guideAppImageFuse">FUSE が未導入の環境では、Ubuntu バージョンに応じて以下を実行してください。</p>
@@ -221,7 +221,7 @@
               </div>
               <p class="cmd-note" data-i18n="editor.downloads.guideAppImageGpu">GPU 描画で不具合が出る場合（任意）：</p>
               <div class="cmd-block">
-                <pre><code>WEBKIT_DISABLE_DMABUF_RENDERER=1 ./Noir_*.AppImage</code></pre>
+                <pre><code>WEBKIT_DISABLE_DMABUF_RENDERER=1 ./NoirCodeEditor_*.AppImage</code></pre>
                 <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
               </div>
             </div>
