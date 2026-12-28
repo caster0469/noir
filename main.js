@@ -10,15 +10,15 @@
     ja: {
       // Meta / titles
       "meta.home.title": "Noir — 純モノクロ・軽量・ローカル完結のツール群",
-      "meta.home.desc": "Noir Editor と NoirCraft を開発する、シンプルで軽量なローカル完結ツールプロジェクト。",
-      "meta.editor.title": "Noir Editor — AI なし。作業を妨げるものもなし。コードだけ。",
-      "meta.editor.desc": "Noir Editor は超軽量・ネイティブ動作のミニマルコードエディターです。",
+      "meta.home.desc": "NoirCodeEditor と NoirCraft を開発する、シンプルで軽量なローカル完結ツールプロジェクト。",
+      "meta.editor.title": "NoirCodeEditor — AI なし。作業を妨げるものもなし。コードだけ。",
+      "meta.editor.desc": "NoirCodeEditor は超軽量・ネイティブ動作のミニマルコードエディターです。",
       "meta.craft.title": "NoirCraft — GUI + Code ハイブリッド Minecraft Mod エディター",
       "meta.craft.desc": "AI 非搭載・Forge 1.20.1 標準同梱の軽量 Minecraft Mod エディター NoirCraft。",
 
       // Shell
       "nav.home": "Home",
-      "nav.editor": "Noir Editor",
+      "nav.editor": "NoirCodeEditor",
       "nav.craft": "NoirCraft",
       "nav.extensions": "Extensions",
       "theme.dark": "Dark",
@@ -54,7 +54,7 @@
       "home.hero.badge": "Noir Project",
       "home.hero.title": "余計なものを削ぎ落とした、ローカル完結のツール群。",
       "home.hero.subtitle":
-        "純モノクロの UI、軽快な動作、クラウドや AI に依存しないシンプルな設計。Noir Editor と NoirCraft の 2 製品を公開・開発しています。",
+        "純モノクロの UI、軽快な動作、クラウドや AI に依存しないシンプルな設計。NoirCodeEditor と NoirCraft の 2 製品を公開・開発しています。",
       "home.hero.ctaProducts": "製品一覧を見る",
       "home.hero.ctaExtensions": "拡張機能ギャラリー",
       "home.concepts.heading": "Noir の設計方針",
@@ -88,7 +88,7 @@
       "editor.hero.subtitle":
         "余計な機能やクラウド依存を排した、超軽量・ネイティブ動作のモノクロコードエディター。起動した瞬間から、あなたの思考と同じ速度でコードが書けます。",
       "editor.hero.allPlatforms": "すべての OS 一覧",
-      "editor.hero.previewAlt": "Noir エディターの画面プレビュー",
+      "editor.hero.previewAlt": "NoirCodeEditor の画面プレビュー",
       "editor.features.heading": "主な機能",
       "editor.features.subheading": "日々の開発に必要な機能だけを、妥協のないネイティブ品質で。",
       "editor.features.f1.title": "超軽量ネイティブ",
@@ -112,7 +112,7 @@
       "editor.downloads.linuxAppImageTitle": "その他 Linux / 上級者向け（自動更新対応）",
       "editor.downloads.unsignedTitle": "未署名ビルドの初回起動手順（macOS / Windows / Linux）",
       "editor.downloads.guideMac":
-        "「“Noir”は壊れているため開けません」または「開発元を確認できないため開けません」と表示される場合は、Noir.app を「アプリケーション」フォルダーへ入れたあと、ターミナルで以下を実行するか「システム設定 > プライバシーとセキュリティ」から「このまま開く」を選択してください。",
+        "「“NoirCodeEditor”は壊れているため開けません」または「開発元を確認できないため開けません」と表示される場合は、NoirCodeEditor.app を「アプリケーション」フォルダーへ入れたあと、ターミナルで以下を実行するか「システム設定 > プライバシーとセキュリティ」から「このまま開く」を選択してください。",
       "editor.downloads.guideWin":
         "SmartScreen の警告が表示された場合は、「詳細情報」をクリックしてから「実行」を選択してください。",
       "editor.downloads.guideLinux":
@@ -176,15 +176,15 @@
     en: {
       // Meta / titles
       "meta.home.title": "Noir — Minimal, lightweight, local-first tools",
-      "meta.home.desc": "A simple, monochrome, local-first tool suite featuring Noir Editor and NoirCraft.",
-      "meta.editor.title": "Noir Editor — No AI. No distractions. Just code.",
+      "meta.home.desc": "A simple, monochrome, local-first tool suite featuring NoirCodeEditor and NoirCraft.",
+      "meta.editor.title": "NoirCodeEditor — No AI. No distractions. Just code.",
       "meta.editor.desc": "An ultra-lightweight, native monochrome code editor.",
       "meta.craft.title": "NoirCraft — Lightweight GUI + Code Minecraft Mod Editor",
       "meta.craft.desc": "An AI-free Minecraft Mod editor with Forge 1.20.1 bundled.",
 
       // Shell
       "nav.home": "Home",
-      "nav.editor": "Noir Editor",
+      "nav.editor": "NoirCodeEditor",
       "nav.craft": "NoirCraft",
       "nav.extensions": "Extensions",
       "theme.dark": "Dark",
@@ -220,7 +220,7 @@
       "home.hero.badge": "Noir Project",
       "home.hero.title": "Stripped-down, local-first tools.",
       "home.hero.subtitle":
-        "Pure monochrome UI, lightweight execution, and zero cloud or AI dependencies. Home to Noir Editor and NoirCraft.",
+        "Pure monochrome UI, lightweight execution, and zero cloud or AI dependencies. Home to NoirCodeEditor and NoirCraft.",
       "home.hero.ctaProducts": "Explore products",
       "home.hero.ctaExtensions": "Extensions gallery",
       "home.concepts.heading": "Design Principles",
@@ -254,7 +254,7 @@
       "editor.hero.subtitle":
         "An ultra-lightweight, native monochrome code editor free of bloat and cloud dependencies. Write code at the speed of thought from the moment it launches.",
       "editor.hero.allPlatforms": "All platforms",
-      "editor.hero.previewAlt": "Noir Editor preview screenshot",
+      "editor.hero.previewAlt": "NoirCodeEditor preview screenshot",
       "editor.features.heading": "Features",
       "editor.features.subheading": "Everything you need for daily development, built with uncompromising native quality.",
       "editor.features.f1.title": "Ultra-lightweight Native",
@@ -278,7 +278,7 @@
       "editor.downloads.linuxAppImageTitle": "Other Linux / Advanced (Auto-update)",
       "editor.downloads.unsignedTitle": "First-launch guide for unsigned builds (macOS / Windows / Linux)",
       "editor.downloads.guideMac":
-        'If macOS says "Noir" is damaged and can\'t be opened or the developer cannot be verified, move Noir.app to the Applications folder and run the command below in Terminal, or choose "Open Anyway" in System Settings > Privacy & Security.',
+        'If macOS says "NoirCodeEditor" is damaged and can\'t be opened or the developer cannot be verified, move NoirCodeEditor.app to the Applications folder and run the command below in Terminal, or choose "Open Anyway" in System Settings > Privacy & Security.',
       "editor.downloads.guideWin":
         'If Windows SmartScreen appears, click "More info" and then select "Run anyway".',
       "editor.downloads.guideLinux":
@@ -404,7 +404,7 @@
 
           <nav class="header-nav" aria-label="Primary">
             <a href="${withBase("")}"${navClass("home")} data-i18n="nav.home">Home</a>
-            <a href="${withBase("editor/")}"${navClass("editor")} data-i18n="nav.editor">Noir Editor</a>
+            <a href="${withBase("editor/")}"${navClass("editor")} data-i18n="nav.editor">NoirCodeEditor</a>
             <a href="${withBase("craft/")}"${navClass("craft")} data-i18n="nav.craft">NoirCraft</a>
             <a href="${withBase("craft/extensions/")}"${navClass("extensions")} data-i18n="nav.extensions">Extensions</a>
           </nav>

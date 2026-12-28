@@ -1,13 +1,13 @@
 # Noir
 
-Noir Editor および NoirCraft の公式ポータルサイト（純モノクロ・ビルド不要の静的サイト）です。Dark / Light テーマ切替と JA / EN 表示切替に対応しています。
+NoirCodeEditor および NoirCraft の公式ポータルサイト（純モノクロ・ビルド不要の静的サイト）です。Dark / Light テーマ切替と JA / EN 表示切替に対応しています。
 
 ## ページ構成
 
 | パス | ファイル | 内容 |
 | --- | --- | --- |
 | `/` | `index.html` | 統合トップ（コンセプト・2 製品一覧・ギャラリー導線） |
-| `/editor/` | `editor/index.html` | Noir Editor 紹介・最新リリースダウンロード |
+| `/editor/` | `editor/index.html` | NoirCodeEditor 紹介・最新リリースダウンロード |
 | `/craft/` | `craft/index.html` | NoirCraft 紹介・ダウンロード・拡張仕様導線 |
 | `/craft/extensions/` | `craft/extensions/index.html` | NoirCraft ターゲット拡張機能ギャラリー（検索・ティア絞り込み） |
 
