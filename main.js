@@ -154,6 +154,19 @@
       "craft.downloads.subheadingVersion": "最新リリース {version} — お使いのプラットフォーム向けパッケージを選択してください。",
       "craft.downloads.subheadingFallback": "リリース準備中です。ソースコードと最新状況は GitHub リポジトリで確認できます。",
       "craft.downloads.notAvailable": "リリース準備中",
+      "craft.downloads.unsignedTitle": "未署名ビルドの初回起動手順（macOS / Windows / Linux）",
+      "craft.downloads.guideMac":
+        "「“NoirCraft”は壊れているため開けません」または「開発元を確認できないため開けません」と表示される場合は、NoirCraft.app を「アプリケーション」フォルダーへ入れたあと、ターミナルで以下を実行するか「システム設定 > プライバシーとセキュリティ」から「このまま開く」を選択してください。",
+      "craft.downloads.guideWin":
+        "SmartScreen の警告が表示された場合は、「詳細情報」をクリックしてから「実行」を選択してください。",
+      "craft.downloads.guideLinux":
+        "ダウンロードした .deb パッケージを以下のコマンドでインストールできます。",
+      "craft.downloads.guideAppImage":
+        "ダウンロードした AppImage に実行権限を付与して起動します。",
+      "craft.downloads.guideAppImageFuse":
+        "FUSE が未導入の環境では、Ubuntu バージョンに応じて以下を実行してください。",
+      "craft.downloads.guideAppImageGpu":
+        "GPU 描画で不具合が出る場合（任意）：",
       "craft.ext.title": "ターゲット拡張と仕様書",
       "craft.ext.desc":
         "実行スクリプトを含まない宣言的データ（JSON + テンプレート）で、Forge 以外のローダーやバージョンを追加できます。",
@@ -307,6 +320,19 @@
       "craft.downloads.subheadingVersion": "Latest release {version} — Select the package for your platform.",
       "craft.downloads.subheadingFallback": "Release is not published yet. Source code and updates are available on GitHub.",
       "craft.downloads.notAvailable": "Coming soon",
+      "craft.downloads.unsignedTitle": "First-launch guide for unsigned builds (macOS / Windows / Linux)",
+      "craft.downloads.guideMac":
+        'If macOS says "NoirCraft" is damaged and can\'t be opened or the developer cannot be verified, move NoirCraft.app to the Applications folder and run the command below in Terminal, or choose "Open Anyway" in System Settings > Privacy & Security.',
+      "craft.downloads.guideWin":
+        'If Windows SmartScreen appears, click "More info" and then select "Run anyway".',
+      "craft.downloads.guideLinux":
+        "Install the downloaded .deb package using the following command:",
+      "craft.downloads.guideAppImage":
+        "Grant execute permission to the downloaded AppImage and launch it:",
+      "craft.downloads.guideAppImageFuse":
+        "If FUSE is not installed, run the command for your Ubuntu version:",
+      "craft.downloads.guideAppImageGpu":
+        "If GPU rendering issues occur (optional):",
       "craft.ext.title": "Target Extensions & Specification",
       "craft.ext.desc":
         "Extend loaders and Minecraft versions using declarative JSON and templates without executable scripts.",
