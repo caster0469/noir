@@ -766,11 +766,325 @@ pre {
   color: var(--text);
 }
 
+/* Extensions Gallery */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.ext-source-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.ext-source-pill {
+  margin-bottom: 0;
+}
+
+.ext-source-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background-color: var(--surface);
+  color: var(--text-subtle);
+  font-size: 11px;
+  font-family: var(--font-mono);
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.ext-source-badge[data-source="remote"] {
+  border-color: var(--border-strong);
+  color: var(--text-muted);
+}
+
+.ext-source-badge[data-source="fallback"] {
+  border-style: dashed;
+  border-color: var(--border-strong);
+  color: var(--text-muted);
+}
+
+.ext-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.ext-search-wrap {
+  position: relative;
+  flex: 1 1 300px;
+  max-width: 480px;
+}
+
+.ext-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-subtle);
+  pointer-events: none;
+}
+
+.ext-search-input {
+  width: 100%;
+  padding: 9px 12px 9px 36px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.4;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.ext-search-input::placeholder {
+  color: var(--text-subtle);
+}
+
+.ext-search-input:focus {
+  outline: none;
+  border-color: var(--border-hover);
+}
+
+.ext-toolbar-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.ext-filter-tabs {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  gap: 2px;
+}
+
+.ext-filter-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-family: var(--font-mono);
+  line-height: 1.3;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.ext-filter-btn:hover {
+  color: var(--text);
+}
+
+.ext-filter-btn.active {
+  background-color: var(--surface-2);
+  border-color: var(--border-strong);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.ext-count {
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--text-subtle);
+  white-space: nowrap;
+}
+
+.ext-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ext-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ext-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ext-card-heading {
+  min-width: 0;
+}
+
+.ext-card-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+}
+
+.ext-card-id {
+  display: inline-block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--text-subtle);
+}
+
+.ext-card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.tier-badge,
+.ext-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 10.5px;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.tier-badge {
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface-2);
+  color: var(--text);
+}
+
+.tier-badge.tier-official {
+  border-color: var(--border-hover);
+}
+
+.tier-badge.tier-verified {
+  border-color: var(--border-strong);
+  color: var(--text-muted);
+}
+
+.tier-badge.tier-community {
+  border-style: dashed;
+  border-color: var(--border-strong);
+  color: var(--text-subtle);
+}
+
+.ext-status-badge {
+  border: 1px solid var(--border);
+  background-color: transparent;
+  color: var(--text-subtle);
+  font-weight: 500;
+}
+
+.ext-card-desc {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  flex: 1;
+}
+
+.ext-specs {
+  margin: 0;
+  padding: 10px 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 12px;
+  background-color: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.ext-spec-item {
+  min-width: 0;
+}
+
+.ext-spec-item dt {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--text-subtle);
+  line-height: 1.3;
+}
+
+.ext-spec-item dd {
+  margin: 2px 0 0;
+  font-size: 13px;
+  font-family: var(--font-mono);
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ext-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 4px;
+}
+
+.ext-author {
+  font-size: 12px;
+  color: var(--text-subtle);
+}
+
+.ext-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.ext-action-btn {
+  padding: 6px 12px;
+  font-size: 12.5px;
+}
+
+.ext-action-btn.is-disabled {
+  color: var(--text-subtle);
+  cursor: default;
+  pointer-events: none;
+  border-style: dashed;
+}
+
+.ext-state-card {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px 24px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .concepts-grid,
   .features-grid,
-  .downloads-grid {
+  .downloads-grid,
+  .ext-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -808,8 +1122,13 @@ pre {
 
   .concepts-grid,
   .features-grid,
-  .downloads-grid {
+  .downloads-grid,
+  .ext-grid {
     grid-template-columns: 1fr;
+  }
+
+  .ext-search-wrap {
+    max-width: none;
   }
 
   .banner-card {

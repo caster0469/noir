@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoirCraft 拡張機能ギャラリー — Noir</title>
+  <meta name="description" content="NoirCraft 向け宣言的ターゲット拡張（Forge / NeoForge / Fabric など）の一覧と検索ギャラリー。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0c' stroke='%2327272a' stroke-width='2'/%3E%3Cpath d='M12.5 8.5c-1.4 0-2 .8-2 2.2v3.1c0 1.1-.5 1.8-1.5 2.2 1 .4 1.5 1.1 1.5 2.2v3.1c0 1.4.6 2.2 2 2.2M19.5 8.5c1.4 0 2 .8 2 2.2v3.1c0 1.1.5 1.8 1.5 2.2-1 .4-1.5 1.1-1.5 2.2v3.1c0 1.4-.6 2.2-2 2.2' fill='none' stroke='%23f4f4f5' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>
+    try {
+      document.documentElement.setAttribute("data-theme", localStorage.getItem("noir-theme") === "light" ? "light" : "dark");
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body data-base="../.." data-page="extensions">
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="ext-source-row">
+            <span class="release-pill ext-source-pill">
+              <span class="release-dot" aria-hidden="true"></span>
+              <span>NoirCraft Extensions</span>
+            </span>
+            <span class="ext-source-badge" id="ext-source-badge" data-source="loading" data-ext-i18n="source.loading">取得元: 読み込み中...</span>
+          </div>
+          <h1 class="hero-title" data-ext-i18n="hero.title">拡張機能ギャラリー</h1>
+          <p class="hero-subtitle" data-ext-i18n="hero.subtitle">
+            実行スクリプトを含まない宣言的ターゲット拡張（JSON + テンプレート）で、対応ローダーや Minecraft バージョンを追加できます。
+          </p>
+          <div class="hero-actions">
+            <a href="../" class="btn btn-ghost" data-ext-i18n="hero.backCraft">NoirCraft に戻る</a>
+            <a href="https://github.com/caster0469/noircraft/blob/main/docs/EXTENSION_SPEC.md" class="btn btn-ghost" target="_blank" rel="noopener noreferrer" data-ext-i18n="hero.spec">EXTENSION_SPEC.md</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="ext-toolbar">
+          <div class="ext-search-wrap">
+            <label for="ext-search" class="sr-only" data-ext-i18n="search.label">拡張機能を検索</label>
+            <svg class="ext-search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input
+              type="search"
+              id="ext-search"
+              class="ext-search-input"
+              placeholder="名前・ID・説明・MCバージョン・ローダーで検索..."
+              data-ext-placeholder="search.placeholder"
+              autocomplete="off"
+              spellcheck="false"
+            >
+          </div>
+
+          <div class="ext-toolbar-right">
+            <div class="ext-filter-tabs" role="group" aria-label="Tier filter">
+              <button type="button" class="ext-filter-btn active" data-tier-filter="all" aria-pressed="true" data-ext-i18n="filter.all">All</button>
+              <button type="button" class="ext-filter-btn" data-tier-filter="official" aria-pressed="false" data-ext-i18n="filter.official">Official</button>
+              <button type="button" class="ext-filter-btn" data-tier-filter="verified" aria-pressed="false" data-ext-i18n="filter.verified">Verified</button>
+            </div>
+            <span class="ext-count" id="ext-count" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="ext-grid" id="ext-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Developer Guide -->
+    <section class="section">
+      <div class="container">
+        <div class="card banner-card">
+          <div class="banner-copy">
+            <h2 class="banner-title" data-ext-i18n="dev.title">拡張機能を作成する</h2>
+            <p class="banner-desc" data-ext-i18n="dev.desc">
+              extension.json・paths.json・テンプレートの構成とレジストリ登録手順は EXTENSION_SPEC.md で確認できます。
+            </p>
+          </div>
+          <div class="banner-actions">
+            <a href="https://github.com/caster0469/noircraft/blob/main/docs/EXTENSION_SPEC.md" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-ext-i18n="dev.spec">EXTENSION_SPEC.md を読む</a>
+            <a href="https://github.com/caster0469/noircraft/blob/main/registry/registry.json" class="btn btn-ghost" target="_blank" rel="noopener noreferrer" data-ext-i18n="dev.registry">registry.json を見る</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="../../main.js" defer></script>
+  <script src="../../extensions.js" defer></script>
+</body>
+</html>
