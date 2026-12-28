@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoirCraft — GUI + Code ハイブリッド Minecraft Mod エディター</title>
+  <meta name="description" content="AI 非搭載・Forge 1.20.1 標準同梱の軽量 Minecraft Mod エディター NoirCraft。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0c' stroke='%2327272a' stroke-width='2'/%3E%3Cpath d='M12.5 8.5c-1.4 0-2 .8-2 2.2v3.1c0 1.1-.5 1.8-1.5 2.2 1 .4 1.5 1.1 1.5 2.2v3.1c0 1.4.6 2.2 2 2.2M19.5 8.5c1.4 0 2 .8 2 2.2v3.1c0 1.1.5 1.8 1.5 2.2-1 .4-1.5 1.1-1.5 2.2v3.1c0 1.4-.6 2.2-2 2.2' fill='none' stroke='%23f4f4f5' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>
+    try {
+      document.documentElement.setAttribute("data-theme", localStorage.getItem("noir-theme") === "light" ? "light" : "dark");
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body data-base=".." data-page="craft" data-release-repo="caster0469/noircraft">
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="release-pill" id="release-pill">
+            <span class="release-dot" aria-hidden="true"></span>
+            <span id="release-pill-text" data-i18n="release.checking">最新リリースを確認中...</span>
+          </div>
+          <h1 class="hero-title" data-i18n="craft.hero.title">GUI とコードでつくる、軽量 Minecraft Mod エディター。</h1>
+          <p class="hero-subtitle" data-i18n="craft.hero.subtitle">
+            AI 非搭載・Forge 1.20.1 標準同梱。3D プレビューや Visual UI 編集、飛び道具設計からコード編集・GitHub PR 連携までを単一ワークスペースに。
+          </p>
+          <div class="hero-actions">
+            <a id="primary-download-btn" class="btn btn-primary" href="https://github.com/caster0469/noircraft">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 2.5v7.25m0 0L4.75 6.5M8 9.75l3.25-3.25M3 13h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span id="primary-download-label">GitHub で確認</span>
+            </a>
+            <a href="#downloads" class="btn btn-ghost" data-i18n="craft.hero.allPlatforms">ダウンロード</a>
+            <a href="./extensions/" class="btn btn-ghost" data-i18n="craft.hero.extensions">拡張機能ギャラリー</a>
+          </div>
+        </div>
+
+        <!-- Screenshot Placeholder -->
+        <div class="screenshot-frame">
+          <div class="screenshot-placeholder">
+            <span class="screenshot-label" data-i18n="craft.preview.label">NoirCraft — Screenshot coming soon</span>
+            <span class="screenshot-caption" data-i18n="craft.preview.caption">ワークスペース画面のスクリーンショットは公開準備中です。</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="craft.features.heading">主な特徴</h2>
+          <p class="section-desc" data-i18n="craft.features.subheading">GUI の直感性とコードの自由度を、軽量なモノクローム環境に統合。</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="5.7" y1="5.7" x2="18.3" y2="18.3"/></svg>
+            </div>
+            <h3 data-i18n="craft.features.f1.title">AI 非搭載</h3>
+            <p data-i18n="craft.features.f1.desc">クラウド AI や自動生成に依存せず、すべての Mod 設計とコードを手元で確実にコントロールできます。</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3 data-i18n="craft.features.f2.title">Forge 1.20.1 標準同梱</h3>
+            <p data-i18n="craft.features.f2.desc">Forge 1.20.1 のターゲット拡張・パス規約・プロジェクトテンプレートを標準で同梱しています。</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+            </div>
+            <h3 data-i18n="craft.features.f3.title">3D プレビュー</h3>
+            <p data-i18n="craft.features.f3.desc">アイテムやモデル・演出の見た目をエディター内で即座に確認しながら調整できます。</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            </div>
+            <h3 data-i18n="craft.features.f4.title">Visual MOD UI Builder</h3>
+            <p data-i18n="craft.features.f4.desc">コンテナ画面やカスタム GUI レイアウトを視覚的に組み上げ、コードと行き来しながら編集可能。</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+            </div>
+            <h3 data-i18n="craft.features.f5.title">飛び道具スタジオ</h3>
+            <p data-i18n="craft.features.f5.desc">弾速・軌道・当たり判定・挙動パラメータを専用スタジオで整理し、効率よくチューニング。</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></svg>
+            </div>
+            <h3 data-i18n="craft.features.f6.title">GitHub PR 連携</h3>
+            <p data-i18n="craft.features.f6.desc">リポジトリ差分確認からプルリクエスト作成まで、開発ワークフローをスムーズに連携。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Downloads -->
+    <section id="downloads" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="craft.downloads.heading">ダウンロード</h2>
+          <p class="section-desc" id="downloads-version-note" data-i18n="craft.downloads.subheading">お使いのプラットフォーム向けパッケージを選択してください。</p>
+        </div>
+
+        <div class="downloads-grid">
+          <article class="card download-card" data-asset-key="win" data-dynamic-file>
+            <div class="download-meta">
+              <span class="download-os">Windows</span>
+              <span class="download-arch">x64</span>
+            </div>
+            <div class="download-file">
+              <code class="download-filename" id="file-win">—</code>
+              <span class="download-size" id="size-win">—</span>
+            </div>
+            <a id="link-win" class="btn btn-secondary download-link" href="https://github.com/caster0469/noircraft" data-i18n="release.viewRepo">GitHub で確認</a>
+          </article>
+
+          <article class="card download-card" data-asset-key="mac" data-dynamic-file>
+            <div class="download-meta">
+              <span class="download-os">macOS</span>
+              <span class="download-arch">Apple Silicon / Intel</span>
+            </div>
+            <div class="download-file">
+              <code class="download-filename" id="file-mac">—</code>
+              <span class="download-size" id="size-mac">—</span>
+            </div>
+            <a id="link-mac" class="btn btn-secondary download-link" href="https://github.com/caster0469/noircraft" data-i18n="release.viewRepo">GitHub で確認</a>
+          </article>
+
+          <article class="card download-card" data-asset-key="linux" data-dynamic-file>
+            <div class="download-meta">
+              <span class="download-os">Linux</span>
+              <span class="download-arch">x86_64</span>
+            </div>
+            <div class="download-file">
+              <code class="download-filename" id="file-linux">—</code>
+              <span class="download-size" id="size-linux">—</span>
+            </div>
+            <a id="link-linux" class="btn btn-secondary download-link" href="https://github.com/caster0469/noircraft" data-i18n="release.viewRepo">GitHub で確認</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Extensions & Spec -->
+    <section class="section">
+      <div class="container">
+        <div class="card banner-card">
+          <div class="banner-copy">
+            <h2 class="banner-title" data-i18n="craft.ext.title">ターゲット拡張と仕様書</h2>
+            <p class="banner-desc" data-i18n="craft.ext.desc">
+              実行スクリプトを含まない宣言的データ（JSON + テンプレート）で、Forge 以外のローダーやバージョンを追加できます。
+            </p>
+          </div>
+          <div class="banner-actions">
+            <a href="./extensions/" class="btn btn-primary" data-i18n="craft.ext.gallery">拡張機能ギャラリー</a>
+            <a href="https://github.com/caster0469/noircraft/blob/main/docs/EXTENSION_SPEC.md" class="btn btn-ghost" target="_blank" rel="noopener noreferrer" data-i18n="craft.ext.spec">EXTENSION_SPEC.md を読む</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="../main.js" defer></script>
+</body>
+</html>

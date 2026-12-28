@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noir Editor — AI なし。作業を妨げるものもなし。コードだけ。</title>
+  <meta name="description" content="Noir Editor は超軽量・ネイティブ動作のミニマルコードエディターです。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0c' stroke='%2327272a' stroke-width='2'/%3E%3Cpath d='M12.5 8.5c-1.4 0-2 .8-2 2.2v3.1c0 1.1-.5 1.8-1.5 2.2 1 .4 1.5 1.1 1.5 2.2v3.1c0 1.4.6 2.2 2 2.2M19.5 8.5c1.4 0 2 .8 2 2.2v3.1c0 1.1.5 1.8 1.5 2.2-1 .4-1.5 1.1-1.5 2.2v3.1c0 1.4-.6 2.2-2 2.2' fill='none' stroke='%23f4f4f5' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>
+    try {
+      document.documentElement.setAttribute("data-theme", localStorage.getItem("noir-theme") === "light" ? "light" : "dark");
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body data-base=".." data-page="editor" data-release-repo="caster0469/noir-editor">
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="release-pill" id="release-pill">
+            <span class="release-dot" aria-hidden="true"></span>
+            <span id="release-pill-text" data-i18n="release.checking">最新リリースを確認中...</span>
+          </div>
+          <h1 class="hero-title" data-i18n="editor.hero.title">AI なし。作業を妨げるものもなし。コードだけ。</h1>
+          <p class="hero-subtitle" data-i18n="editor.hero.subtitle">
+            余計な機能やクラウド依存を排した、超軽量・ネイティブ動作のモノクロコードエディター。起動した瞬間から、あなたの思考と同じ速度でコードが書けます。
+          </p>
+          <div class="hero-actions">
+            <a id="primary-download-btn" class="btn btn-primary" href="https://github.com/caster0469/noir-editor">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 2.5v7.25m0 0L4.75 6.5M8 9.75l3.25-3.25M3 13h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span id="primary-download-label">ダウンロード</span>
+            </a>
+            <a href="#downloads" class="btn btn-ghost" data-i18n="editor.hero.allPlatforms">すべての OS 一覧</a>
+            <a href="https://github.com/caster0469/noir-editor" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Editor Preview Image -->
+        <div class="hero-preview">
+          <img src="../assets/noir-preview.jpeg" alt="Noir エディターの画面プレビュー" data-i18n-alt="editor.hero.previewAlt" loading="eager" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="editor.features.heading">主な機能</h2>
+          <p class="section-desc" data-i18n="editor.features.subheading">日々の開発に必要な機能だけを、妥協のないネイティブ品質で。</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 data-i18n="editor.features.f1.title">超軽量ネイティブ</h3>
+            <p data-i18n="editor.features.f1.desc">Electron や重いランタイムを使わないネイティブバイナリ。起動もファイル切替も瞬時に完了します。</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 data-i18n="editor.features.f2.title">多言語 LSP＆ミニマップ</h3>
+            <p data-i18n="editor.features.f2.desc">各種 Language Server Protocol に対応した補完・定義ジャンプ・診断と、見通しの良いミニマップを搭載。</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <h3 data-i18n="editor.features.f3.title">Run Manager＆ライブプレビュー</h3>
+            <p data-i18n="editor.features.f3.desc">ビルド・テスト・開発サーバーをワンクリックで管理し、Web や成果物をそのままプレビューできます。</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            </div>
+            <h3 data-i18n="editor.features.f4.title">統合ターミナル</h3>
+            <p data-i18n="editor.features.f4.desc">エディター下部にシームレスに統合された高速ターミナル。作業コンテキストを離れずコマンドを実行できます。</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></svg>
+            </div>
+            <h3 data-i18n="editor.features.f5.title">設定不要の GitHub 連携</h3>
+            <p data-i18n="editor.features.f5.desc">リポジトリの状態把握、変更差分、ブランチ操作まで、複雑なプラグイン設定なしですぐに使えます。</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3 data-i18n="editor.features.f6.title">分割差分フォーマッター＆横断検索</h3>
+            <p data-i18n="editor.features.f6.desc">Side-by-Side の差分確認と自動フォーマット、プロジェクト全体を対象とした高速な横断検索を提供します。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Downloads -->
+    <section id="downloads" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="editor.downloads.heading">ダウンロード</h2>
+          <p class="section-desc" id="downloads-version-note" data-i18n="editor.downloads.subheading">お使いのプラットフォーム向けパッケージを選択してください。</p>
+        </div>
+
+        <div class="downloads-grid">
+          <article class="card download-card" data-asset-key="mac-arm">
+            <div class="download-meta">
+              <span class="download-os">macOS</span>
+              <span class="download-arch">Apple Silicon</span>
+            </div>
+            <div class="download-file">
+              <code>aarch64.dmg</code>
+              <span class="download-size" id="size-mac-arm">—</span>
+            </div>
+            <a id="link-mac-arm" class="btn btn-secondary download-link" href="https://github.com/caster0469/noir-editor" data-i18n="editor.downloads.btn">ダウンロード</a>
+          </article>
+
+          <article class="card download-card" data-asset-key="mac-x64">
+            <div class="download-meta">
+              <span class="download-os">macOS</span>
+              <span class="download-arch">Intel</span>
+            </div>
+            <div class="download-file">
+              <code>x64.dmg</code>
+              <span class="download-size" id="size-mac-x64">—</span>
+            </div>
+            <a id="link-mac-x64" class="btn btn-secondary download-link" href="https://github.com/caster0469/noir-editor" data-i18n="editor.downloads.btn">ダウンロード</a>
+          </article>
+
+          <article class="card download-card" data-asset-key="win-x64">
+            <div class="download-meta">
+              <span class="download-os">Windows</span>
+              <span class="download-arch">x64</span>
+            </div>
+            <div class="download-file">
+              <code>x64-setup.exe</code>
+              <span class="download-size" id="size-win-x64">—</span>
+            </div>
+            <a id="link-win-x64" class="btn btn-secondary download-link" href="https://github.com/caster0469/noir-editor" data-i18n="editor.downloads.btn">ダウンロード</a>
+          </article>
+
+          <article class="card download-card" data-asset-key="linux-deb">
+            <div class="download-meta">
+              <span class="download-os" data-i18n="editor.downloads.linuxDebTitle">Ubuntu / Debian（推奨）</span>
+              <span class="download-arch">amd64</span>
+            </div>
+            <div class="download-file">
+              <code>amd64.deb</code>
+              <span class="download-size" id="size-linux-deb">—</span>
+            </div>
+            <a id="link-linux-deb" class="btn btn-secondary download-link" href="https://github.com/caster0469/noir-editor" data-i18n="editor.downloads.btn">ダウンロード</a>
+          </article>
+
+          <article class="card download-card" data-asset-key="linux-appimage">
+            <div class="download-meta">
+              <span class="download-os" data-i18n="editor.downloads.linuxAppImageTitle">その他 Linux / 上級者向け（自動更新対応）</span>
+              <span class="download-arch">x86_64</span>
+            </div>
+            <div class="download-file">
+              <code>.AppImage</code>
+              <span class="download-size" id="size-linux-appimage">—</span>
+            </div>
+            <a id="link-linux-appimage" class="btn btn-secondary download-link" href="https://github.com/caster0469/noir-editor" data-i18n="editor.downloads.btn">ダウンロード</a>
+          </article>
+        </div>
+
+        <details class="unsigned-guide">
+          <summary data-i18n="editor.downloads.unsignedTitle">未署名ビルドの初回起動手順（macOS / Windows / Linux）</summary>
+          <div class="unsigned-content">
+            <div class="guide-item">
+              <h4>macOS</h4>
+              <p data-i18n="editor.downloads.guideMac">「“Noir”は壊れているため開けません」または「開発元を確認できないため開けません」と表示される場合は、<code>Noir.app</code> を「アプリケーション」フォルダーへ入れたあと、ターミナルで以下を実行するか「システム設定 &gt; プライバシーとセキュリティ」から「このまま開く」を選択してください。</p>
+              <div class="cmd-block">
+                <pre><code>xattr -cr /Applications/Noir.app</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
+            </div>
+            <div class="guide-item">
+              <h4>Windows</h4>
+              <p data-i18n="editor.downloads.guideWin">SmartScreen の警告が表示された場合は、「詳細情報」をクリックしてから「実行」を選択してください。</p>
+            </div>
+            <div class="guide-item">
+              <h4>Ubuntu / Debian</h4>
+              <p data-i18n="editor.downloads.guideLinux">ダウンロードした <code>.deb</code> パッケージを以下のコマンドでインストールできます。</p>
+              <div class="cmd-block">
+                <pre><code>sudo apt install ./Noir_*.deb</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
+            </div>
+            <div class="guide-item">
+              <h4>Linux AppImage</h4>
+              <p data-i18n="editor.downloads.guideAppImage">ダウンロードした AppImage に実行権限を付与して起動します。</p>
+              <div class="cmd-block">
+                <pre><code>chmod +x Noir_*.AppImage &amp;&amp; ./Noir_*.AppImage</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
+              <p class="cmd-note" data-i18n="editor.downloads.guideAppImageFuse">FUSE が未導入の環境では、Ubuntu バージョンに応じて以下を実行してください。</p>
+              <span class="cmd-label">Ubuntu 22.04</span>
+              <div class="cmd-block">
+                <pre><code>sudo apt install libfuse2</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
+              <span class="cmd-label">Ubuntu 24.04</span>
+              <div class="cmd-block">
+                <pre><code>sudo apt install libfuse2t64</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
+              <p class="cmd-note" data-i18n="editor.downloads.guideAppImageGpu">GPU 描画で不具合が出る場合（任意）：</p>
+              <div class="cmd-block">
+                <pre><code>WEBKIT_DISABLE_DMABUF_RENDERER=1 ./Noir_*.AppImage</code></pre>
+                <button type="button" class="copy-btn" data-i18n="cmd.copy">コピー</button>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="../main.js" defer></script>
+</body>
+</html>
